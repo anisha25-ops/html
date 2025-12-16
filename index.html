@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=divice-width" initial="1.0">
+    <title>Student Profile & Course Portal</title>
+</head>
+
+<body>
+    <header>
+        <h1>Student profile & Course Portal (HTML Only)</h1>
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#profile">PROFILE</a>
+            <a href="#courses">COURSES</a>
+            <a href="#feedback">FEEDBACK</a>
+            <a href="#gradetable">GRADE TABLE</a>
+            <a href="#contact">CONTACT</a>
+        </nav><br><br>
+    </header>
+    <hr>
+    <main>
+        <section id="home">
+            <h1><u>HOME</u></h1>
+            <h1>Welcome to my profile </h1>
+            <p>I'm Anisha, a learner exploring web development.
+                I’m currently studying HTML and CSS, and I’ve already built my own portfolio website.
+                I enjoy creating projects and improving my skills.</p>
+        </section>
+        <hr>
+
+        <section id="profile">
+            <h1><u>PROFILE</u></h1>
+            <h2><u>Personal Details</u></h2>
+            <img src="anisha.png " alt="my photo" height="200">
+            <p><b>Name:-</b>Anisha Beck</p>
+            <p><b>Age:-</b> 23</p>
+            <p><b>Qualification:-</b>Graduate (BSc math)</p>
+            <p><b>Address:-</b>Bartoli Jashpur Nagar (C.G.) </p>
+            <p>Hi, I’m Anisha!
+                I’m a growing and enthusiastic learner in the field of web development,
+                currently focusing on HTML and CSS. I recently built my first portfolio website,
+                which helped me understand the basics of design, layout, and responsive structure.
+                I enjoy creating clean and simple webpages, and I love learning new concepts every day.
+                My goal is to improve my front-end development skills, work on more real projects, and eventually move
+                into advanced web technologies.
+                I’m passionate about learning, practicing, and becoming better step by step.</p>
+            <h2><u>Hobbies</u></h2>
+            <ul>
+                <li>traveling</li>
+                <li>reading books</li>
+                <li>listening song</li>
+                <li>drawing</li>
+            </ul>
+            <h2><u>Skills</u></h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Communication</li>
+                <li>Team-Work</li>
+                <li>Collabrasion</li>
+            </ul>
+        </section>
+        <hr>
+
+        <section id="courses">
+            <h1><u>COURSES</u></h1>
+            <h2>Programming course at NavGurukul Jashpur campus.</h2>
+            <strong><a href="https://www.navgurukul.org/">About NavGurukul</a></strong><br><br>
+            <ul>
+                <li>
+                    <h3>HTML</h3>
+                </li>
+                <p>HTML is the basic language used to structure and display content on a website.</p>
+                <li>
+                    <h3>CSS</h3>
+                </li>
+                <p>CSS is used to make websites look attractive with colors, layouts, fonts, spacing, and design.</p>
+            </ul>
+        </section>
+        <hr>
+
+        <section id="feedback">
+            <h1><u>SUBMIT FEEDBACK</u></h1>
+            <form action="submit.html" method="post">
+                <lable for="text">Name:</lable>
+                <input type="text" id="text" placeholder=" enter your name" required><br><br>
+                <lable for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email" required><br><br>
+                    <label>feedback Type</label>
+                    <select>
+                        <option>complaint</option>
+                        <option>Suggestion</option>
+                        <option>Appreciation</ooption>
+                    </select><br><br>
+                    <lable for="textarea">Your feedback</lable><br><br>
+                    <textarea type="textarea" id="textarea" placeholder="feedback..."></textarea><br><br>
+
+                    <button>submit</button>
+            </form><br><br>
+        </section>
+        <hr>
+
+        <section id="grade table">
+            <h1><u>GRADE TABLE</u></h1>
+            <caption>BSc math<br>Sarguja Univercity-2025</caption><br><br>
+            <table border="5">
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hindi Bhasa</td>
+                        <td>50</td>
+                        <td>C2</td>
+                    </tr>
+                    <tr>
+                        <td>English language</td>
+                        <td>51</td>
+                        <td>C1</td>
+                    </tr>
+                    <tr>
+                        <td>Maths</td>
+                        <td>84</td>
+                        <td>A2</td>
+                    </tr>
+                    <tr>
+                        <td>Chemistry</td>
+                        <td>58</td>
+                        <td>C1</td>
+                    </tr>
+                    <tr>
+                        <td>Physics</td>
+                        <td>88</td>
+                        <td>A2</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>TOTAL</td>
+                        <td>331</td>
+                        <td>B2</td>
+                    </tr>
+                </tfoot>
+            </table><br>
+        </section>
+        <hr>
+
+        <section id="contact">
+            <h1><u>CONTACT</u></h1>
+            <p>Email:<a href="mailto:anisha25@navgurukul.org">anisha25@navgurukul.org</a></p>
+            <p>Linkedin:<a href="https://www.linkedin.com/feed/">Linkedin</a></p>
+            <p>Mobile:-<a href="tel:6266710569">6266710569</a></p>
+        </section>
+        <hr>
+    </main>
+    <footer>
+        <p>&copy; 2025 Anisha. Thank you for visiting my porfile</p>
+    </footer>
+</body>
+
+</html>
